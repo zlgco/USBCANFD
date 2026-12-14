@@ -1,4 +1,4 @@
-# USB CAN FD 인터페이스
+# CAN FD USB 인터페이스
 
 CAN FD(CAN Flexible Data-rate)는 CAN 버스의 최신 업그레이드로, 최대 64바이트의 데이터와 최대 5Mbps(일부 장비 실험실 환경에서는 최대 8Mbps)의 유연한 데이터 도메인 전송 속도를 제공합니다.
 
